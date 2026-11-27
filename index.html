@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enosfera · Transformamos comunidades en oportunidades comerciales</title>
+<meta name="description" content="Enosfera es una plataforma de Commercial Community: creadores, productores y empresas del vino transforman sus comunidades en oportunidades comerciales con preventas colectivas de productos y experiencias.">
+<!-- En revisión: sacar esta línea cuando la landing esté lista para difundirse. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Inter:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.469.0/font/lucide.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a href="#inicio" class="nav__logo" aria-label="Enosfera, ir al inicio">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><path d="M6.08 30 55.06 44A26 26 0 0 1 6.08 30Z" fill="var(--orange)"/><circle cx="32" cy="32" r="26" fill="none" stroke="#fff" stroke-width="6"/></svg>
+      <span>enosfera</span>
+    </a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#para-quien">Para quién</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#preventas">Preventas</a>
+      <a href="#modelo">Modelo</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <button type="button" class="button is-small" data-open>Sumate</button>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. Hero -->
+<section id="inicio" class="hero">
+  <div class="container hero__in">
+    <span class="eyebrow eyebrow--dark hero__fade">Commercial Community del vino</span>
+    <div class="hero-title">
+      <h1 class="hero-title__h1">Transformamos comunidades en oportunidades comerciales.</h1>
+    </div>
+    <p class="hero__sub hero__fade">Creadores, productores y empresas del vino lanzan preventas colectivas con su comunidad: venta anticipada de productos y experiencias, organizada, segura y escalable.</p>
+    <p class="hero__who hero__fade">Un mismo ecosistema digital para toda la industria del vino.</p>
+    <div class="hero__actions hero__fade">
+      <button type="button" class="button" data-open="preventa">Lanzá tu preventa</button>
+      <button type="button" class="button is-secondary" data-open="miembro">Sumate a la comunidad</button>
+    </div>
+  </div>
+  <div class="hero__media" aria-hidden="true">
+    <div class="hero__glow"></div>
+    <div class="hero__frame"><img src="assets/img/copas-barricas.jpg" alt="" width="960" height="540"></div>
+  </div>
+</section>
+
+<!-- 2. Para quién -->
+<section id="para-quien" class="section is-light">
+  <div class="container container--md">
+    <div class="center-head">
+      <span class="eyebrow" data-reveal>Para quién es</span>
+      <h2 class="h2" data-reveal>Para quienes ya tienen una comunidad y quieren convertirla en ventas.</h2>
+    </div>
+
+    <div class="diagram" id="diagram">
+      <div class="diagram__core" data-reveal>
+        <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><path d="M6.08 30 55.06 44A26 26 0 0 1 6.08 30Z" fill="var(--orange)"/><circle cx="32" cy="32" r="26" fill="none" stroke="#000" stroke-width="6"/></svg>
+        <span>enosfera</span>
+      </div>
+      <svg class="diagram__lines" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M500 0 C500 60 167 60 167 120"/>
+        <path d="M500 0 L500 120"/>
+        <path d="M500 0 C500 60 833 60 833 120"/>
+      </svg>
+      <div class="diagram__cards">
+        <article class="side-card" data-reveal>
+          <span class="tag">Creadores</span>
+          <h3 class="h4">Creadores</h3>
+          <p class="side-card__who">Sommeliers, enólogos, comunicadores y docentes.</p>
+          <p>Convertí tu audiencia en compradores de tus experiencias, cursos y selecciones.</p>
+          <button type="button" class="link-arrow" data-open="proyecto">Presentá tu proyecto <i class="eno-icon icon-arrow-right" aria-hidden="true"></i></button>
+        </article>
+        <article class="side-card" data-reveal>
+          <span class="tag">Productores</span>
+          <h3 class="h4">Productores</h3>
+          <p class="side-card__who">Bodegas, fincas y proyectos de vino.</p>
+          <p>Vendé tu próxima etiqueta o cosecha antes de embotellarla.</p>
+          <button type="button" class="link-arrow" data-open="proyecto">Presentá tu proyecto <i class="eno-icon icon-arrow-right" aria-hidden="true"></i></button>
+        </article>
+        <article class="side-card" data-reveal>
+          <span class="tag">Empresas</span>
+          <h3 class="h4">Empresas</h3>
+          <p class="side-card__who">Vinotecas, restaurantes, distribuidoras y marcas.</p>
+          <p>Lanzá productos y experiencias con la demanda confirmada de antemano.</p>
+          <button type="button" class="link-arrow" data-open="proyecto">Presentá tu proyecto <i class="eno-icon icon-arrow-right" aria-hidden="true"></i></button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Cómo funciona: lista sticky con imágenes en crossfade -->
+<section id="como-funciona" class="built is-light">
+  <div class="built__sticky">
+    <div class="container built__grid">
+      <div class="built__text">
+        <span class="eyebrow">Cómo funciona</span>
+        <h2 class="h2">De la comunidad a la venta, en tres pasos.</h2>
+        <ol class="built__list">
+          <li class="built__item is-active" data-step="0"><span class="mono">01</span><div><h3 class="h5">Reuní a tu comunidad</h3><p>Tu espacio en Enosfera, con quienes ya te siguen y quienes te van a descubrir.</p></div></li>
+          <li class="built__item" data-step="1"><span class="mono">02</span><div><h3 class="h5">Lanzá una preventa colectiva</h3><p>Un producto o una experiencia, con cantidad mínima, precio y plazo.</p></div></li>
+          <li class="built__item" data-step="2"><span class="mono">03</span><div><h3 class="h5">Concretá la venta</h3><p>Si se alcanza el mínimo, la preventa se confirma y cada compra queda registrada.</p></div></li>
+        </ol>
+      </div>
+      <div class="built__media" aria-hidden="true">
+        <img class="built__img is-active" src="assets/img/hero-racimo.jpg" alt="" data-img="0">
+        <img class="built__img" src="assets/img/cata-mesa.jpg" alt="" data-img="1">
+        <img class="built__img" src="assets/img/cosecha-cajon.jpg" alt="" data-img="2">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Story: el propósito, pineado con cambio de fondo -->
+<section id="proposito" class="story" aria-label="El propósito">
+  <div class="story__sticky">
+    <div class="story__block" data-story="0">
+      <span class="eyebrow">El propósito</span>
+      <p class="story__phrase">Una comunidad no es solo audiencia. Es demanda.</p>
+    </div>
+    <div class="story__block" data-story="1">
+      <span class="mono story__n">01</span>
+      <p class="story__phrase">Tu comunidad ya confía en vos.</p>
+      <p class="story__text">Hoy esa confianza se pierde entre mensajes, transferencias y planillas.</p>
+    </div>
+    <div class="story__block" data-story="2">
+      <span class="mono story__n">02</span>
+      <p class="story__phrase">Vendé antes de producir.</p>
+      <p class="story__text">La preventa colectiva confirma la demanda antes de comprometer stock.</p>
+    </div>
+    <div class="story__block" data-story="3">
+      <span class="mono story__n">03</span>
+      <p class="story__phrase">Organizado, seguro y escalable.</p>
+      <p class="story__text">La misma infraestructura para diez compradores o para diez mil.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Herramientas -->
+<section id="herramientas" class="section is-light">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <span class="eyebrow" data-reveal>Infraestructura</span>
+        <h2 class="h2" data-reveal>Tecnológica, comercial e institucional.</h2>
+      </div>
+      <button type="button" class="button is-dark" data-open="proyecto" data-reveal>Presentá tu proyecto</button>
+    </div>
+    <div class="tools">
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-ticket" aria-hidden="true"></i><span class="mono">Tecnológica</span></div><h3 class="h5">Preventas colectivas</h3><p>Cantidad mínima, plazo y seguimiento de cada compra.</p></article>
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-wallet" aria-hidden="true"></i><span class="mono">Tecnológica</span></div><h3 class="h5">Cobros integrados</h3><p>Pagos con Mercado Pago, dentro de Enosfera.</p></article>
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-users" aria-hidden="true"></i><span class="mono">Comercial</span></div><h3 class="h5">Comunidad segmentada</h3><p>Por intereses, perfiles y niveles de conocimiento.</p></article>
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-chart-column" aria-hidden="true"></i><span class="mono">Comercial</span></div><h3 class="h5">Reputación y estadísticas</h3><p>Valoraciones de compradores y datos de cada operación.</p></article>
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-receipt-text" aria-hidden="true"></i><span class="mono">Institucional</span></div><h3 class="h5">Comprobante digital</h3><p>Cada compra tiene el suyo: único, transferible y trazable.</p></article>
+      <article class="tool" data-reveal><div class="tool__top"><i class="eno-icon icon-shield-check" aria-hidden="true"></i><span class="mono">Institucional</span></div><h3 class="h5">Reglas claras</h3><p>Condiciones, devoluciones y arrepentimiento, iguales para todos.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Qué podés hacer -->
+<section id="que-hacer" class="section is-light section--tight-top">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <span class="eyebrow" data-reveal>Qué podés vender en preventa</span>
+        <h2 class="h2" data-reveal>Productos y experiencias.</h2>
+      </div>
+    </div>
+    <div class="cards4">
+      <article class="card" data-reveal>
+        <div class="card__img"><img src="assets/img/cata-mesa.jpg" alt="Copas servidas en una mesa al aire libre, frente al viñedo" loading="lazy" width="960" height="540"></div>
+        <div class="card__tags"><span class="pill">Experiencia</span></div>
+        <h3 class="card__title">Catas, visitas y viajes</h3>
+        <p>Se confirman cuando se completa el cupo mínimo.</p>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__img"><img src="assets/img/copas-barricas.jpg" alt="Cinco copas con vinos de distintos colores sobre una mesa de madera" loading="lazy" width="960" height="540"></div>
+        <div class="card__tags"><span class="pill">Producto</span></div>
+        <h3 class="card__title">Selecciones y cajas</h3>
+        <p>Combinaciones armadas por un creador o una vinoteca.</p>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__img"><img src="assets/img/cosecha-cajon.jpg" alt="Cajón con uvas tintas recién cosechadas" loading="lazy" width="960" height="540"></div>
+        <div class="card__tags"><span class="pill">Producto</span></div>
+        <h3 class="card__title">Nuevas etiquetas y cosechas</h3>
+        <p>Vendidas antes de embotellar, con fecha de entrega estimada.</p>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__img"><img src="assets/img/vid-invierno.jpg" alt="Manos con guantes trabajando una vid en invierno" loading="lazy" width="960" height="720"></div>
+        <div class="card__tags"><span class="pill">Contenido</span></div>
+        <h3 class="card__title">Cursos y contenidos</h3>
+        <p>Formación y contenido exclusivo, con lanzamiento anticipado.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Compras anticipadas -->
+<section id="preventas" class="section is-press">
+  <div class="container">
+    <div class="press-head">
+      <span class="press-head__label" data-reveal>Preventas colectivas</span>
+      <h2 class="h2" data-reveal>Vendé con la demanda confirmada.</h2>
+      <p class="text-lg press-muted" data-reveal>Tu comunidad compra por anticipado. Si se alcanza el mínimo, el proyecto sale con las ventas ya hechas.</p>
+    </div>
+
+    <h3 class="h5 press-sub" data-reveal>Cómo funciona una preventa</h3>
+    <ol class="press-cards">
+      <li class="press-card" data-reveal><div class="press-card__meta"><span class="press-card__src">Paso 01</span></div><p class="press-card__title">Definís el producto, la cantidad mínima y el plazo.</p></li>
+      <li class="press-card" data-reveal><div class="press-card__meta"><span class="press-card__src">Paso 02</span></div><p class="press-card__title">Tu comunidad compra por anticipado.</p></li>
+      <li class="press-card" data-reveal><div class="press-card__meta"><span class="press-card__src">Paso 03</span></div><p class="press-card__title">Si se alcanza el mínimo, la preventa se confirma. Si no, nadie paga.</p></li>
+      <li class="press-card" data-reveal><div class="press-card__meta"><span class="press-card__src">Paso 04</span></div><p class="press-card__title">Cada compra recibe un comprobante digital para el canje.</p></li>
+    </ol>
+
+    <div class="pre-grid">
+      <div class="pre-grid__col">
+        <div class="note-dark" data-reveal>
+          <span class="mono note-dark__k">Importante</span>
+          <p class="h5">Una compra anticipada, no una inversión.</p>
+          <p class="press-muted">Se compra un producto antes de que esté disponible. No hay participación societaria ni rentabilidad.</p>
+        </div>
+        <div data-reveal><button type="button" class="button" data-open="preventa">Lanzá tu preventa</button></div>
+      </div>
+
+      <div class="pre-grid__col" aria-label="Ejemplo ilustrativo de una preventa y de su comprobante">
+        <div class="dcard" data-reveal>
+          <div class="dcard__head"><span class="mono">Preventa · Finca Dos Acequias</span><span class="pill pill--dark">Ejemplo ilustrativo</span></div>
+          <p class="h4">Criolla, primera cosecha</p>
+          <p class="press-muted small">Caja de tres botellas de criolla, una variedad histórica de Mendoza, de un parral de 60 años.</p>
+          <div class="dcard__num"><b>86</b> <span>de 100 cajas de cantidad mínima</span></div>
+          <div class="dbar" role="img" aria-label="86 cajas compradas sobre una cantidad mínima de 100"><div style="width:86%"></div></div>
+          <dl class="dcard__kv">
+            <div><dt>Cierre de la preventa</dt><dd>28 de febrero de 2027</dd></div>
+            <div><dt>Entrega estimada</dt><dd>Octubre de 2027</dd></div>
+            <div><dt>Precio final · caja de tres</dt><dd>$ 54.000</dd></div>
+          </dl>
+        </div>
+        <div class="dcard dcard--ticket" data-reveal>
+          <div class="dcard__head"><span class="mono">Comprobante digital</span><span class="pill pill--ok"><i class="eno-icon icon-check" aria-hidden="true"></i>Preventa confirmada</span></div>
+          <p class="dcard__code">N.º ENO-0427-1183</p>
+          <dl class="dcard__kv dcard__kv--3">
+            <div><dt>Producto</dt><dd>Criolla, primera cosecha · caja de tres</dd></div>
+            <div><dt>Productor</dt><dd>Finca Dos Acequias</dd></div>
+            <div><dt>A nombre de</dt><dd>Carolina Méndez</dd></div>
+          </dl>
+          <ol class="track">
+            <li class="is-done">Compra registrada</li>
+            <li class="is-done">Preventa confirmada</li>
+            <li>Producto canjeado</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Comunidad y miembros -->
+<section id="comunidad" class="section is-light">
+  <div class="container">
+    <div class="center-head">
+      <span class="eyebrow" data-reveal>La comunidad</span>
+      <h2 class="h2" data-reveal>Toda la industria del vino, en un mismo ecosistema.</h2>
+      <p class="text-lg muted" data-reveal>Una comunidad segmentada por intereses, perfiles y niveles de conocimiento. Sumarte es gratis.</p>
+      <div data-reveal><button type="button" class="button is-dark" data-open="miembro">Sumate a la comunidad</button></div>
+    </div>
+    <div class="cols3 cols4">
+      <div class="col-item" data-reveal><i class="eno-icon icon-compass" aria-hidden="true"></i><h3 class="h5">Descubrí</h3><p>Productores, creadores y proyectos según lo que te interesa.</p></div>
+      <div class="col-item" data-reveal><i class="eno-icon icon-graduation-cap" aria-hidden="true"></i><h3 class="h5">Aprendé a tu ritmo</h3><p>Del primer descorche al conocimiento técnico.</p></div>
+      <div class="col-item" data-reveal><i class="eno-icon icon-wine" aria-hidden="true"></i><h3 class="h5">Participá</h3><p>Catas, visitas y encuentros con cupo.</p></div>
+      <div class="col-item" data-reveal><i class="eno-icon icon-ticket" aria-hidden="true"></i><h3 class="h5">Comprá antes</h3><p>Lanzamientos en preventa, antes de que salgan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Pagos y gestión -->
+<section id="modelo" class="section is-light section--tight-top">
+  <div class="container pay">
+    <div class="pay__text">
+      <span class="eyebrow" data-reveal>Modelo</span>
+      <h2 class="h2" data-reveal>Ganamos cuando vos vendés.</h2>
+      <p class="muted" data-reveal>Enosfera cobra una comisión solo sobre las operaciones concretadas. Si una preventa no se confirma, no hay comisión. Así se reparte cada venta:</p>
+      <dl class="costs" data-reveal>
+        <div><dt>Tu precio</dt><dd>Lo definís vos.</dd></div>
+        <div><dt>Comisión de Enosfera</dt><dd>La paga quien compra, incluida en el precio final.</dd></div>
+        <div><dt>Comisión de Mercado Pago</dt><dd>Se descuenta de lo que recibís.</dd></div>
+      </dl>
+    </div>
+    <div class="example" data-reveal>
+      <span class="pill">Ejemplo ilustrativo</span>
+      <p class="h4 example__t">Una caja en preventa a $ 50.000</p>
+      <div class="example__row"><span class="mono">Tu precio</span><b>$ 50.000</b></div>
+      <div class="example__row"><span class="mono">Precio final</span><b>$ 55.000</b><small>Incluye la comisión de Enosfera.</small></div>
+      <div class="example__row is-accent"><span class="mono">Recibís</span><b>$ 50.000</b><small>Menos la comisión de Mercado Pago.</small></div>
+      <p class="small muted">Montos ilustrativos. Los cargos vigentes se informan antes de cada operación.</p>
+    </div>
+  </div>
+  <div class="container">
+    <p class="notice-line" data-reveal><i class="eno-icon icon-sparkles" aria-hidden="true"></i>Próximamente, para marcas y empresas: publicidad segmentada, servicios comerciales y funcionalidades premium.</p>
+  </div>
+</section>
+
+<!-- 10. Cómo participar -->
+<section id="participar" class="section is-light section--tight-top">
+  <div class="container">
+    <div class="split-head">
+      <div>
+        <span class="eyebrow" data-reveal>Cómo sumarte</span>
+        <h2 class="h2" data-reveal>Tres pasos para empezar.</h2>
+      </div>
+    </div>
+    <ol class="steps3">
+      <li class="step-card" data-reveal><span class="mono">01</span><h3 class="h5">Presentá tu proyecto</h3><p>Contanos qué hacés en el mundo del vino.</p></li>
+      <li class="step-card" data-reveal><span class="mono">02</span><h3 class="h5">Lo revisamos juntos</h3><p>Analizamos tu comunidad y la propuesta que querés lanzar.</p></li>
+      <li class="step-card" data-reveal><span class="mono">03</span><h3 class="h5">Lanzá tu primera preventa</h3><p>Con tu espacio listo y tu comunidad adentro.</p></li>
+    </ol>
+    <p class="notice-line" data-reveal><i class="eno-icon icon-info" aria-hidden="true"></i>En esta etapa incorporamos participantes de manera gradual.</p>
+  </div>
+</section>
+
+<!-- 11. Preguntas frecuentes -->
+<section id="preguntas" class="section is-light section--tight-top">
+  <div class="container faq">
+    <div class="faq__head">
+      <span class="eyebrow" data-reveal>Preguntas frecuentes</span>
+      <h2 class="h2" data-reveal>Antes de empezar.</h2>
+      <div data-reveal><button type="button" class="button is-dark" data-open>Sumate</button></div>
+    </div>
+    <div class="faq__list" data-reveal>
+      <details name="faq" open><summary>¿Qué es una preventa colectiva?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>Una venta anticipada con cantidad mínima y plazo. Tu comunidad compra antes de que el producto o la experiencia estén disponibles, y la operación se confirma solo si se alcanza el mínimo.</p></div></details>
+      <details name="faq"><summary>¿Es una inversión?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>No. Quien compra adquiere un producto o una experiencia por anticipado. No hay participación societaria ni rentabilidad.</p></div></details>
+      <details name="faq"><summary>¿Qué pasa si no se alcanza el mínimo?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>La preventa no se confirma y nadie paga: si ya se había cobrado, se devuelve el total.</p></div></details>
+      <details name="faq"><summary>¿Cuánto cuesta?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>Crear tu espacio y sumarte a la comunidad es gratis. Enosfera cobra una comisión solo sobre las operaciones concretadas, y se informa antes de cada compra.</p></div></details>
+      <details name="faq"><summary>¿Qué necesito para vender?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>CUIT y una cuenta de Mercado Pago. Te los pedimos recién cuando lanzás tu primera preventa.</p></div></details>
+      <details name="faq"><summary>¿Quién entrega el producto?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>Quien lo vende. Cada preventa informa la fecha estimada y la forma de entrega o canje.</p></div></details>
+      <details name="faq"><summary>¿Se puede regalar una compra?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>Sí. El comprobante digital se puede transferir a otra persona dentro de Enosfera.</p></div></details>
+      <details name="faq"><summary>¿Puede sumarse una empresa?<i class="eno-icon icon-chevron-down" aria-hidden="true"></i></summary><div class="faq__a"><p>Sí. Vinotecas, restaurantes, distribuidoras y marcas pueden lanzar preventas igual que creadores y productores.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12. CTA -->
+<section class="cta">
+  <div class="cta__bg" aria-hidden="true"><img src="assets/img/portada-vina.jpg" alt="" loading="lazy"></div>
+  <div class="container cta__in">
+    <h2 class="cta__title" data-reveal>Tu comunidad es tu próxima oportunidad.</h2>
+    <p class="cta__tag" data-reveal>Enosfera: transformamos comunidades en oportunidades comerciales.</p>
+    <div class="hero__actions" data-reveal>
+      <button type="button" class="button" data-open="preventa">Lanzá tu preventa</button>
+      <button type="button" class="button is-secondary" data-open="miembro">Sumate a la comunidad</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#inicio" class="nav__logo" aria-label="Enosfera, volver al inicio">
+          <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><path d="M6.08 30 55.06 44A26 26 0 0 1 6.08 30Z" fill="var(--orange)"/><circle cx="32" cy="32" r="26" fill="none" stroke="#fff" stroke-width="6"/></svg>
+          <span>enosfera</span>
+        </a>
+        <p>Transformamos comunidades en oportunidades comerciales.</p>
+      </div>
+      <div class="footer__col">
+        <span class="mono">Plataforma</span>
+        <a href="#para-quien">Para quién</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#preventas">Preventas</a>
+        <a href="#modelo">Modelo</a>
+      </div>
+      <div class="footer__col">
+        <span class="mono">Legales</span>
+        <a href="#terminos">Términos y condiciones</a>
+        <a href="#privacidad">Política de privacidad</a>
+        <a href="#arrepentimiento" class="footer__regret"><i class="eno-icon icon-undo-2" aria-hidden="true"></i>Botón de arrepentimiento</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Enosfera</span>
+      <span>Beber con moderación. Prohibida su venta a menores de 18 años.</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="m-t" data-lenis-prevent>
+  <div class="sheet">
+    <button type="button" class="modal__close" aria-label="Cerrar" data-close><i class="eno-icon icon-x" aria-hidden="true"></i></button>
+
+    <form class="form" id="form" novalidate>
+      <div>
+        <span class="eyebrow">Etapa inicial</span>
+        <h2 id="m-t" class="h4">Presentá tu proyecto en Enosfera.</h2>
+        <p class="muted" id="m-intro">Queremos conocer quién sos, qué relación tenés con el mundo del vino y qué propuestas te gustaría desarrollar dentro de la comunidad.</p>
+      </div>
+
+      <div class="alert" role="alert" id="n-server" hidden><i class="eno-icon icon-circle-alert" aria-hidden="true"></i><div><b>No pudimos enviar tus datos.</b><p>Lo que completaste sigue acá. Probá de nuevo en un momento.</p></div></div>
+      <div class="alert" role="alert" id="n-fields" hidden><i class="eno-icon icon-circle-alert" aria-hidden="true"></i><div><b>Faltan algunos datos.</b><p>Revisá los campos marcados y volvé a enviar.</p></div></div>
+
+      <div class="group" role="group" aria-label="Perfil o actividad" data-field="perfil">
+        <span class="group__l">Perfil o actividad</span>
+        <div class="chips" data-chips="perfil" data-mode="single"></div>
+        <span class="hint" id="perfil-hint">Elegí la opción que mejor te describe.</span>
+        <span class="err" hidden></span>
+      </div>
+
+      <div class="form-grid">
+        <div class="eno-field" data-field="nombre"><label for="f-nombre">Nombre y apellido</label><div class="eno-field__box"><input id="f-nombre" name="nombre" autocomplete="name"></div><span class="eno-field__hint" hidden></span></div>
+        <div class="eno-field" data-field="email"><label for="f-email">Email</label><div class="eno-field__box"><input id="f-email" name="email" type="email" placeholder="nombre@ejemplo.com" autocomplete="email"></div><span class="eno-field__hint" hidden></span></div>
+        <div class="eno-field" data-field="whatsapp"><label for="f-whatsapp" id="l-whatsapp">WhatsApp</label><div class="eno-field__box"><input id="f-whatsapp" name="whatsapp" type="tel" placeholder="261 555 0123" autocomplete="tel"></div><span class="eno-field__hint" hidden></span></div>
+        <div class="group" data-field="provincia">
+          <label for="f-prov" class="group__l">Provincia</label>
+          <select id="f-prov" name="provincia" class="ctl"><option value="">Elegí tu provincia</option></select>
+          <span class="err" hidden></span>
+        </div>
+      </div>
+
+      <div class="eno-field" data-field="red" data-only="proyecto"><label for="f-red">Sitio web o redes sociales</label><div class="eno-field__box"><input id="f-red" name="red" placeholder="instagram.com/tu.proyecto o tuproyecto.com"></div><span class="eno-field__hint" hidden></span></div>
+
+      <div class="group" role="group" aria-label="Comunidad o audiencia actual" data-only="proyecto">
+        <span class="group__l">Comunidad o audiencia actual <span class="opt">Opcional.</span></span>
+        <div class="chips" data-chips="comunidad" data-mode="single"></div>
+        <span class="hint">No hay un mínimo. Nos ayuda a conocer tu proyecto.</span>
+      </div>
+
+      <div class="group" role="group" aria-labelledby="l-intereses">
+        <span class="group__l"><span id="l-intereses">¿Qué propuestas te gustaría desarrollar?</span> <span class="opt">Podés elegir más de una.</span></span>
+        <div class="chips" data-chips="intereses" data-mode="multi"></div>
+      </div>
+
+      <div class="eno-field" data-only="proyecto"><label for="f-proyecto">¿Qué te gustaría lanzar en preventa? <span class="opt">Opcional.</span></label><div class="eno-field__box"><input id="f-proyecto" name="proyecto" placeholder="Por ejemplo: 100 cajas de una nueva criolla, para la cosecha 2027"></div></div>
+
+      <div class="group" data-only="proyecto">
+        <label for="f-hoy" class="group__l">¿Cómo comercializás actualmente tus productos o servicios? <span class="opt">Opcional.</span></label>
+        <textarea id="f-hoy" name="hoy" rows="2" maxlength="280" class="ctl" placeholder="Por ejemplo: organizo las catas por mensaje y cobro por transferencia."></textarea>
+      </div>
+
+      <div class="hp" aria-hidden="true"><input name="sitio" tabindex="-1" autocomplete="off"></div>
+
+      <div data-field="acepta">
+        <label class="check"><input type="checkbox" id="f-acepta" name="acepta"><span class="check__box"><i class="eno-icon icon-check" aria-hidden="true"></i></span><span>Declaro que soy mayor de 18 años y acepto la política de privacidad.</span></label>
+        <span class="err" hidden></span>
+      </div>
+
+      <div class="form__foot">
+        <button type="submit" class="button is-dark" id="submit">Enviar postulación</button>
+        <span class="hint" id="submit-note">Postularte es gratuito y no implica ningún compromiso.</span>
+      </div>
+    </form>
+
+    <div class="success" id="success" hidden>
+      <span class="success__ico"><i class="eno-icon icon-circle-check" aria-hidden="true"></i></span>
+      <h2 id="s-title" class="h4">¡Recibimos tu postulación!</h2>
+      <p class="muted" id="s-text">Vamos a leerla con atención y te responderemos por email o por WhatsApp.</p>
+      <button type="button" class="button is-terciary" data-close>Listo</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="assets/js/landing.js"></script>
+<script src="assets/js/motion.js"></script>
+</body>
+</html>
